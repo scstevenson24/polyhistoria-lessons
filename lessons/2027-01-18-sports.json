@@ -1,0 +1,91 @@
+{
+  "subject": "Sports",
+  "paths": [
+    {
+      "id": "sports-this-week",
+      "title": "This week in sports",
+      "lessons": [
+        {
+          "id": "sports-weekly-2027-01-18-01",
+          "title": "How baseball's Hall of Fame vote works",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Results due January 19",
+              "body": "The Baseball Hall of Fame plans to announce the writers' vote for its 2027 class on January 19 at 6 p.m. Eastern. Here's how that vote works.",
+              "emoji": "⚾"
+            },
+            {
+              "headline": "Who gets a ballot",
+              "body": "Voters are members of the Baseball Writers' Association of America who have covered the game for at least 10 years. In 2026, 425 ballots were cast.",
+              "emoji": "✍️"
+            },
+            {
+              "headline": "Who can be on it",
+              "body": "A player needs at least 10 major league seasons and must have been retired for at least five calendar years.",
+              "emoji": "📋"
+            },
+            {
+              "headline": "Up to 10 names",
+              "body": "Each writer can vote for anywhere from zero to 10 players. Write-ins aren't allowed, and ballots were due by December 31.",
+              "emoji": "🔟"
+            },
+            {
+              "headline": "The magic number: 75%",
+              "body": "To get in, a player must be named on at least 75% of ballots. In 2026, that meant 319 of 425.",
+              "emoji": "🎯"
+            },
+            {
+              "headline": "Stay alive with 5%",
+              "body": "A player named on fewer than 5% of ballots drops off. Others can stay on for up to 10 years; after that, their case goes to the Era Committees.",
+              "emoji": "⏳"
+            },
+            {
+              "headline": "Even Cy Young had to wait",
+              "body": "In the first vote, in 1936, Ty Cobb led with 222 of 226 ballots. Cy Young got only about 49% and wasn't elected that year.",
+              "emoji": "🕰️"
+            },
+            {
+              "headline": "Only one unanimous pick",
+              "body": "Mariano Rivera, in 2019, is still the only player named on 100% of the writers' ballots.",
+              "emoji": "💯"
+            }
+          ],
+          "takeaway": "Baseball writers with 10+ years of experience vote for up to 10 players; it takes 75% to reach Cooperstown and 5% to stay on the ballot.",
+          "quiz": [
+            {
+              "question": "What share of ballots does a player need to be elected?",
+              "options": [
+                "50%",
+                "66%",
+                "75%"
+              ],
+              "answerIndex": 2,
+              "explanation": "It takes 75%, which was 319 of 425 ballots in 2026."
+            },
+            {
+              "question": "What happens to a player named on fewer than 5% of ballots?",
+              "options": [
+                "He drops off the ballot",
+                "He's automatically elected later",
+                "He gets a bonus year"
+              ],
+              "answerIndex": 0,
+              "explanation": "Players under 5% are removed from future writers' ballots."
+            },
+            {
+              "question": "Who is the only player named on every writer's ballot?",
+              "options": [
+                "Babe Ruth",
+                "Ty Cobb",
+                "Mariano Rivera"
+              ],
+              "answerIndex": 2,
+              "explanation": "Rivera was unanimous in 2019. Even Ty Cobb missed four ballots in 1936."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

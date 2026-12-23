@@ -1,0 +1,171 @@
+{
+  "subject": "History",
+  "paths": [
+    {
+      "id": "history-this-week",
+      "title": "This week in history",
+      "lessons": [
+        {
+          "id": "history-weekly-2027-01-18-01",
+          "title": "The gold flakes that started a stampede",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Something shiny in the water",
+              "body": "On January 24, 1848, James Marshall was building a sawmill for John Sutter at Coloma, in California's Sierra Nevada foothills. In the mill's channel he spotted gold. \"I reached my hand down and picked it up.\"",
+              "emoji": "✨"
+            },
+            {
+              "headline": "Keep it quiet",
+              "body": "Sutter wanted the news kept secret. He feared a rush would wreck his plans for a farming empire.",
+              "emoji": "🤫"
+            },
+            {
+              "headline": "California changes hands",
+              "body": "Nine days later, on February 2, 1848, the United States and Mexico signed the treaty ending their war. It handed California to the United States.",
+              "emoji": "📜"
+            },
+            {
+              "headline": "\"Gold from the American River!\"",
+              "body": "Merchant Samuel Brannan opened a store selling prospecting supplies, then walked San Francisco's streets holding a vial of gold and shouting the news.",
+              "emoji": "📣"
+            },
+            {
+              "headline": "The president confirms it",
+              "body": "On December 5, 1848, President James K. Polk confirmed the discovery in an address to Congress. The rush took off.",
+              "emoji": "🏛️"
+            },
+            {
+              "headline": "The forty-niners",
+              "body": "About 90,000 people arrived in 1849 alone, half by land and half by sea. Roughly 300,000 came in all, from the eastern U.S., Latin America, Asia and Europe.",
+              "emoji": "🧳"
+            },
+            {
+              "headline": "Ghost ships in the bay",
+              "body": "Crews deserted for the goldfields, leaving hundreds of ships abandoned in San Francisco. Some became stores, hotels and even a jail. The town grew from under 1,000 people to about 25,000.",
+              "emoji": "🚢"
+            },
+            {
+              "headline": "A heavy price",
+              "body": "Squatters overran Sutter's land and his workers quit. Far worse, California's Native population fell by about 80% in the two decades after the rush began.",
+              "emoji": "💔"
+            }
+          ],
+          "takeaway": "James Marshall's gold find at Sutter's Mill on January 24, 1848, set off the California Gold Rush, which reshaped the West at a terrible cost to Native Californians.",
+          "quiz": [
+            {
+              "question": "Where did James Marshall find gold?",
+              "options": [
+                "At a sawmill he was building for John Sutter",
+                "On a San Francisco beach",
+                "In a Nevada silver mine"
+              ],
+              "answerIndex": 0,
+              "explanation": "He spotted it in the mill's water channel at Coloma."
+            },
+            {
+              "question": "Who confirmed the gold discovery to Congress in December 1848?",
+              "options": [
+                "Abraham Lincoln",
+                "James K. Polk",
+                "Andrew Jackson"
+              ],
+              "answerIndex": 1,
+              "explanation": "President Polk's December 5, 1848 address made it official."
+            },
+            {
+              "question": "What happened to many ships that reached San Francisco?",
+              "options": [
+                "They were sent back full of gold",
+                "Crews abandoned them for the goldfields",
+                "The Navy seized them"
+              ],
+              "answerIndex": 1,
+              "explanation": "Some abandoned ships were turned into stores, hotels and a jail."
+            }
+          ]
+        },
+        {
+          "id": "history-weekly-2027-01-18-02",
+          "title": "Why presidents take office on January 20",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "It used to be March",
+              "body": "Presidents are sworn in on January 20. But for most of American history, Inauguration Day was March 4.",
+              "emoji": "📅"
+            },
+            {
+              "headline": "A slow-moving start",
+              "body": "March 4 traced back to 1789, the date set for the new government to begin. Counting votes and traveling to the capital took a long time back then.",
+              "emoji": "🐴"
+            },
+            {
+              "headline": "Stuck waiting",
+              "body": "That left about four months between the election and the new president. The outgoing \"lame duck\" stayed in charge while the winner waited.",
+              "emoji": "🦆"
+            },
+            {
+              "headline": "Secession Winter",
+              "body": "After Lincoln won in 1860, seven Southern states left the Union before he took office. Lincoln had no power yet, and President Buchanan left the crisis to him.",
+              "emoji": "❄️"
+            },
+            {
+              "headline": "A Depression waiting game",
+              "body": "After Franklin Roosevelt won in 1932, the country waited four months for his New Deal while the Depression dragged on and markets stayed shaky.",
+              "emoji": "🏦"
+            },
+            {
+              "headline": "The 20th Amendment",
+              "body": "Ratified January 23, 1933, the 20th Amendment moved Inauguration Day to January 20 and the start of a new Congress to January 3.",
+              "emoji": "✍️"
+            },
+            {
+              "headline": "A soggy first",
+              "body": "FDR became the first president sworn in on January 20, in 1937. It was miserable: about 0.69 inches of rain fell around midday, and it was about 33°F at noon.",
+              "emoji": "🌧️"
+            },
+            {
+              "headline": "Side by side outdoors",
+              "body": "It was also the first time the vice president, John Nance Garner, took his oath outdoors on the same platform as the president.",
+              "emoji": "🤝"
+            }
+          ],
+          "takeaway": "The 20th Amendment, ratified in 1933, moved Inauguration Day from March 4 to January 20 to shorten the long lame-duck gap; FDR's rainy 1937 inauguration was the first.",
+          "quiz": [
+            {
+              "question": "What was Inauguration Day before the 20th Amendment?",
+              "options": [
+                "January 1",
+                "March 4",
+                "July 4"
+              ],
+              "answerIndex": 1,
+              "explanation": "March 4 dated back to the start of the government in 1789."
+            },
+            {
+              "question": "Who was the first president inaugurated on January 20?",
+              "options": [
+                "Herbert Hoover",
+                "Franklin Roosevelt",
+                "Harry Truman"
+              ],
+              "answerIndex": 1,
+              "explanation": "FDR's second inauguration, in 1937, was the first on January 20."
+            },
+            {
+              "question": "What problem did the change aim to fix?",
+              "options": [
+                "Cold weather in March",
+                "The long gap between election and inauguration",
+                "Too many Sunday inaugurations"
+              ],
+              "answerIndex": 1,
+              "explanation": "A four-month lame-duck period caused trouble in crises like 1860 and 1932."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

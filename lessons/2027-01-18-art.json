@@ -1,0 +1,91 @@
+{
+  "subject": "Art and literature",
+  "paths": [
+    {
+      "id": "art-weekly",
+      "title": "Art and literature: weekly picks",
+      "lessons": [
+        {
+          "id": "art-weekly-2027-01-18-01",
+          "title": "The Raven made Poe famous, and paid him $9",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Born in Boston",
+              "body": "Edgar Allan Poe was born January 19, 1809, in Boston, to parents who were actors. Orphaned at two, he was raised in Richmond, Virginia, by merchant John Allan.",
+              "emoji": "🎂"
+            },
+            {
+              "headline": "Talented and broke",
+              "body": "By the 1840s, Poe was a working writer and editor but often penniless. Before his big hit, he reportedly had about $4 to his name.",
+              "emoji": "🪫"
+            },
+            {
+              "headline": "A bird at the door",
+              "body": "On January 29, 1845, \"The Raven\" appeared in the New York Evening Mirror. A raven visits a grieving man and answers every question with one word: \"Nevermore.\"",
+              "emoji": "🐦‍⬛"
+            },
+            {
+              "headline": "Paid about $9",
+              "body": "Poe was likely paid about $9 for the poem, roughly $400 today. With weak copyright protection, he earned nothing from the many reprints.",
+              "emoji": "💵"
+            },
+            {
+              "headline": "An overnight sensation",
+              "body": "Within weeks it was reprinted more than 10 times, spawned parodies, and became a favorite to recite at literary gatherings. Poe became one of America's most talked-about writers.",
+              "emoji": "🔥"
+            },
+            {
+              "headline": "A mysterious end",
+              "body": "In October 1849, Poe was found semiconscious in a Baltimore tavern. He died four days later, at age 40.",
+              "emoji": "🕯️"
+            },
+            {
+              "headline": "The birthday visitor",
+              "body": "For decades, a mystery visitor left three roses and a half-full bottle of cognac at Poe's Baltimore grave before dawn on his birthday. In 2012 the tradition was declared over.",
+              "emoji": "🌹"
+            },
+            {
+              "headline": "Nevermore, on the gridiron",
+              "body": "In 1996, Baltimore's new NFL team let fans vote on a name. \"Ravens\" won easily, with 22,463 of 33,748 votes, a nod to Poe's poem.",
+              "emoji": "🏈"
+            }
+          ],
+          "takeaway": "Poe, born January 19, 1809, earned only about $9 for \"The Raven,\" yet the 1845 poem made him famous and still inspires Baltimore's NFL team.",
+          "quiz": [
+            {
+              "question": "About how much was Poe paid for \"The Raven\"?",
+              "options": [
+                "$9",
+                "$900",
+                "$9,000"
+              ],
+              "answerIndex": 0,
+              "explanation": "He was likely paid about $9, and earned nothing from the reprints."
+            },
+            {
+              "question": "What one word does the raven keep repeating?",
+              "options": [
+                "Forever",
+                "Nevermore",
+                "Remember"
+              ],
+              "answerIndex": 1,
+              "explanation": "The raven answers every question with \"Nevermore.\""
+            },
+            {
+              "question": "How did Baltimore's NFL team get the name Ravens?",
+              "options": [
+                "The owner's favorite bird",
+                "A fan vote honoring Poe's poem",
+                "A naming contest for kids"
+              ],
+              "answerIndex": 1,
+              "explanation": "In 1996, fans picked Ravens in a newspaper phone poll."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
