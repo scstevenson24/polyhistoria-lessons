@@ -1,0 +1,92 @@
+{
+  "subject": "Economics and money",
+  "paths": [
+    {
+      "id": "economics-weekly",
+      "title": "Economics and money: weekly picks",
+      "lessons": [
+        {
+          "id": "economics-weekly-2027-01-04-01",
+          "title": "Why America stopped making pennies",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "The last penny",
+              "body": "On November 12, 2025, the U.S. Mint in Philadelphia struck its final penny for everyday use, ending a run of about 232 years.",
+              "emoji": "🪙"
+            },
+            {
+              "headline": "Costs more than it's worth",
+              "body": "In 2024, each penny cost the Mint 3.69 cents to make and distribute. Ten years earlier it cost 1.42 cents.",
+              "emoji": "💸"
+            },
+            {
+              "headline": "Mostly zinc, not copper",
+              "body": "Since 1982, pennies have been 97.5% zinc with a thin copper coating. The Mint switched because the copper in older pennies was becoming worth more than a cent.",
+              "emoji": "🧪"
+            },
+            {
+              "headline": "Hundreds of billions out there",
+              "body": "An estimated 300 billion pennies are already in circulation, far more than stores need. They're still legal tender, so you can keep spending them.",
+              "emoji": "🫙"
+            },
+            {
+              "headline": "Rounding to the nickel",
+              "body": "As pennies run short, many stores round cash totals to the nearest 5 cents. Totals ending in 1, 2, 6 or 7 cents round down; 3, 4, 8 or 9 round up.",
+              "emoji": "🔢"
+            },
+            {
+              "headline": "Canada went first",
+              "body": "Canada stopped sending pennies to banks in February 2013. Its rounding applies only to cash; card and cheque payments are still charged to the exact cent.",
+              "emoji": "🍁"
+            },
+            {
+              "headline": "The nickel's even worse",
+              "body": "In 2024, each nickel cost 13.78 cents to make. It was the 19th straight year both the penny and the nickel cost more than their face value.",
+              "emoji": "📉"
+            },
+            {
+              "headline": "Who saves, who pays",
+              "body": "The Mint expects to save $56 million a year. The Richmond Fed estimates rounding could cost shoppers about $6 million a year.",
+              "emoji": "⚖️"
+            }
+          ],
+          "takeaway": "The U.S. stopped making everyday pennies in November 2025 because each one cost 3.69 cents to make, so cash totals are often rounded to the nearest nickel.",
+          "quiz": [
+            {
+              "question": "How much did a penny cost to make in 2024?",
+              "options": [
+                "0.8 cents",
+                "1 cent",
+                "3.69 cents",
+                "13.78 cents"
+              ],
+              "answerIndex": 2,
+              "explanation": "Each penny cost 3.69 cents to make and distribute. 13.78 cents was the nickel's cost."
+            },
+            {
+              "question": "What are modern pennies mostly made of?",
+              "options": [
+                "Copper",
+                "Zinc",
+                "Steel"
+              ],
+              "answerIndex": 1,
+              "explanation": "Since 1982 they've been 97.5% zinc with a thin copper coating."
+            },
+            {
+              "question": "Under nearest-nickel rounding, what does a $1.57 cash total become?",
+              "options": [
+                "$1.55",
+                "$1.60",
+                "$1.57"
+              ],
+              "answerIndex": 0,
+              "explanation": "Totals ending in 7 cents round down to the nearest 5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

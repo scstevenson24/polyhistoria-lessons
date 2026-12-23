@@ -1,0 +1,91 @@
+{
+  "subject": "Geography",
+  "paths": [
+    {
+      "id": "geography-weekly",
+      "title": "Geography: weekly picks",
+      "lessons": [
+        {
+          "id": "geography-weekly-2027-01-04-01",
+          "title": "The year Samoa skipped a Friday",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A Friday that never came",
+              "body": "In Samoa, Thursday, December 29, 2011, was followed directly by Saturday, December 31. Friday, December 30 simply never happened there.",
+              "emoji": "📆"
+            },
+            {
+              "headline": "Jumping the date line",
+              "body": "Samoa had moved itself to the other side of the International Date Line. It went from one of the last places to start each day to one of the first.",
+              "emoji": "🦘"
+            },
+            {
+              "headline": "Why skip a day?",
+              "body": "Samoa's main trading partners are Australia and New Zealand, nearly a full day ahead. Samoa's prime minister said that meant \"losing out on two working days a week.\"",
+              "emoji": "💼"
+            },
+            {
+              "headline": "A line no law draws",
+              "body": "The date line roughly follows the 180th meridian, opposite the prime meridian at Greenwich, England. But no international law or treaty sets it.",
+              "emoji": "🌐"
+            },
+            {
+              "headline": "That's why it zigzags",
+              "body": "Because countries choose which side they're on, the line zigs and zags through the Pacific instead of running straight from pole to pole.",
+              "emoji": "〰️"
+            },
+            {
+              "headline": "Kiribati's split-day problem",
+              "body": "Kiribati's islands once sat on both sides of the line, so parts of the country were on different dates. Some islands skipped December 31, 1994, to put everyone on the same day.",
+              "emoji": "🏝️"
+            },
+            {
+              "headline": "First to greet the New Year",
+              "body": "Today Kiritimati, in Kiribati, is among the first places to see each New Year, even though it sits almost directly south of Hawaii.",
+              "emoji": "🎆"
+            },
+            {
+              "headline": "Neighbors a day apart",
+              "body": "Samoa and nearby American Samoa now show the same clock time but are 24 hours apart. American Samoa is among the last inhabited places to see each New Year.",
+              "emoji": "🕰️"
+            }
+          ],
+          "takeaway": "The International Date Line isn't set by any law, so countries like Samoa and Kiribati have moved it, even skipping whole days to line up with their neighbors.",
+          "quiz": [
+            {
+              "question": "Why did Samoa skip December 30, 2011?",
+              "options": [
+                "To celebrate New Year first for tourism",
+                "To line up its work week with Australia and New Zealand",
+                "Because of a calendar printing error"
+              ],
+              "answerIndex": 1,
+              "explanation": "Being nearly a day behind its main trading partners cost Samoa two working days a week."
+            },
+            {
+              "question": "Who decides where the International Date Line runs?",
+              "options": [
+                "A United Nations treaty",
+                "No law sets it; countries choose their side",
+                "Britain's Royal Observatory"
+              ],
+              "answerIndex": 1,
+              "explanation": "The line is a convention, not law, which is why it zigzags."
+            },
+            {
+              "question": "Which place is among the first to see each New Year?",
+              "options": [
+                "Kiritimati, in Kiribati",
+                "American Samoa",
+                "Honolulu"
+              ],
+              "answerIndex": 0,
+              "explanation": "Kiritimati is almost due south of Hawaii but celebrates the New Year a full day earlier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

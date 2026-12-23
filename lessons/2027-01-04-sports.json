@@ -1,0 +1,91 @@
+{
+  "subject": "Sports",
+  "paths": [
+    {
+      "id": "sports-this-week",
+      "title": "This week in sports",
+      "lessons": [
+        {
+          "id": "sports-weekly-2027-01-04-01",
+          "title": "Why both teams now get the ball in overtime",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "No ties in January",
+              "body": "In the NFL playoffs, a game can't end in a tie. If it's level after four quarters, teams play 15-minute overtime periods until somebody wins.",
+              "emoji": "🏈"
+            },
+            {
+              "headline": "The old way: sudden death",
+              "body": "From 1974 to 2010, overtime was pure sudden death. The first team to score won, even with a field goal on the opening drive.",
+              "emoji": "⚡"
+            },
+            {
+              "headline": "A 2010 tweak",
+              "body": "In 2010, the NFL changed it. A touchdown on the first possession still ended the game, but after a first-drive field goal, the other team got a chance.",
+              "emoji": "🔧"
+            },
+            {
+              "headline": "Thirteen seconds in Kansas City",
+              "body": "In a January 2022 playoff game, Buffalo took a three-point lead with 13 seconds left. Kansas City drove for a tying 49-yard field goal, then won the overtime coin toss.",
+              "emoji": "⏳"
+            },
+            {
+              "headline": "Buffalo never touched the ball",
+              "body": "The Chiefs scored a touchdown on their first overtime drive and won 42-36. The Bills' offense never got a snap in overtime, and the loss sparked a push for change.",
+              "emoji": "😤"
+            },
+            {
+              "headline": "Now both teams get a turn",
+              "body": "That spring, owners changed playoff overtime so each team gets a possession, even if the first team scores a touchdown. If it's still tied after that, the next score wins.",
+              "emoji": "🔄"
+            },
+            {
+              "headline": "Tested on the biggest stage",
+              "body": "Super Bowl LVIII in February 2024 went to overtime under the new rule. The Chiefs beat the 49ers 25-22.",
+              "emoji": "🏆"
+            },
+            {
+              "headline": "The regular season catches up",
+              "body": "In 2025, owners gave regular-season games the same both-teams-get-a-turn rule. But regular-season overtime is one 10-minute period, and those games can still end in a tie.",
+              "emoji": "📅"
+            }
+          ],
+          "takeaway": "Since 2022, both teams get a possession in NFL playoff overtime, a change sparked by the Bills never touching the ball in a 2022 playoff loss to the Chiefs.",
+          "quiz": [
+            {
+              "question": "How long is each NFL playoff overtime period?",
+              "options": [
+                "10 minutes",
+                "15 minutes",
+                "20 minutes"
+              ],
+              "answerIndex": 1,
+              "explanation": "Playoff overtime periods are 15 minutes. Regular-season overtime is one 10-minute period."
+            },
+            {
+              "question": "Which playoff game pushed the NFL to guarantee both teams a possession?",
+              "options": [
+                "Chiefs vs. Bills, January 2022",
+                "Patriots vs. Falcons, Super Bowl LI",
+                "Packers vs. Cowboys, the Ice Bowl"
+              ],
+              "answerIndex": 0,
+              "explanation": "The Bills never got the ball in overtime of their 42-36 loss at Kansas City."
+            },
+            {
+              "question": "Can an NFL regular-season game still end in a tie?",
+              "options": [
+                "Yes, if it's tied after the 10-minute overtime",
+                "No, never",
+                "Only in the last week of the season"
+              ],
+              "answerIndex": 0,
+              "explanation": "Regular-season games get one 10-minute overtime period and can end tied. Playoff games can't."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "subject": "History",
+  "paths": [
+    {
+      "id": "history-this-week",
+      "title": "This week in history",
+      "lessons": [
+        {
+          "id": "history-weekly-2027-01-04-01",
+          "title": "The pamphlet that talked America into independence",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A pamphlet with no name on it",
+              "body": "On January 10, 1776, a 47-page pamphlet called Common Sense appeared in Philadelphia. The author left his name off. He feared he could be charged with treason.",
+              "emoji": "📜"
+            },
+            {
+              "headline": "A newcomer from England",
+              "body": "The writer was Thomas Paine, an Englishman who had been in Philadelphia only about a year. He arrived carrying a letter of recommendation from Benjamin Franklin.",
+              "emoji": "🚢"
+            },
+            {
+              "headline": "Saying what others wouldn't",
+              "body": "Fighting with Britain had been going on for months, but many colonists still hoped to make up with the king. Paine argued that independence was the only logical choice.",
+              "emoji": "🗣️"
+            },
+            {
+              "headline": "Was it Franklin?",
+              "body": "With no author named, some readers guessed Benjamin Franklin had written it. Thomas Jefferson recalled that belief in a letter decades later, in 1821.",
+              "emoji": "🕵️"
+            },
+            {
+              "headline": "A bestseller, but how big?",
+              "body": "It sold tens of thousands of copies within weeks. Paine claimed over 100,000 were in circulation. Bigger claims, like half a million, are doubted, and the true number is unknown.",
+              "emoji": "📈"
+            },
+            {
+              "headline": "Washington is persuaded",
+              "body": "On January 31, 1776, George Washington wrote to his aide Joseph Reed praising the pamphlet's \"sound Doctrine, and unanswerable reasoning.\" He expected it to win many people over to separation.",
+              "emoji": "🎖️"
+            },
+            {
+              "headline": "Giving the money away",
+              "body": "Paine gave his royalties to the Continental Army and later let anyone reprint it for free. About six months after Common Sense appeared, Congress declared independence.",
+              "emoji": "🎁"
+            }
+          ],
+          "takeaway": "Thomas Paine's anonymous Common Sense, published January 10, 1776, made the case for independence and helped win over even George Washington.",
+          "quiz": [
+            {
+              "question": "Why did Paine publish Common Sense without his name?",
+              "options": [
+                "He was too modest",
+                "He feared being charged with treason",
+                "Franklin asked him to",
+                "Printers refused to name authors"
+              ],
+              "answerIndex": 1,
+              "explanation": "Arguing for independence could have gotten him charged with treason."
+            },
+            {
+              "question": "What did Paine do with his royalties?",
+              "options": [
+                "Bought a farm",
+                "Paid his printer's debts",
+                "Gave them to the Continental Army"
+              ],
+              "answerIndex": 2,
+              "explanation": "He donated them to the army, and later let anyone reprint the pamphlet for free."
+            },
+            {
+              "question": "Who did some readers first guess had written it?",
+              "options": [
+                "Benjamin Franklin",
+                "John Adams",
+                "George Washington"
+              ],
+              "answerIndex": 0,
+              "explanation": "Jefferson later recalled that the pamphlet was for a while believed to be Franklin's."
+            }
+          ]
+        },
+        {
+          "id": "history-weekly-2027-01-04-02",
+          "title": "The Battle of New Orleans came after the peace",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Peace signed, but nobody knew",
+              "body": "On December 24, 1814, diplomats signed the Treaty of Ghent to end the War of 1812. The news had to cross the Atlantic by ship, and it hadn't reached Louisiana.",
+              "emoji": "✉️"
+            },
+            {
+              "headline": "Britain goes for New Orleans",
+              "body": "About 8,000 British soldiers under General Sir Edward Pakenham landed near New Orleans. The city was the key port for trade on the Mississippi River.",
+              "emoji": "⛵"
+            },
+            {
+              "headline": "Jackson's patchwork army",
+              "body": "General Andrew Jackson's roughly 5,700 men included Tennessee and Kentucky frontiersmen, Louisiana militia, free men of color, Choctaw warriors, and pirate Jean Lafitte's privateers.",
+              "emoji": "🧩"
+            },
+            {
+              "headline": "A pirate's warning",
+              "body": "Jean Lafitte warned the Americans of the British attack ahead of time. About 50 of his Baratarian men helped run Jackson's cannons.",
+              "emoji": "🏴‍☠️"
+            },
+            {
+              "headline": "Dug in behind a canal",
+              "body": "Jackson's men held a fortified line along the Rodriguez Canal on the Chalmette Plantation, downriver from the city. On January 8, 1815, the British attacked it head-on.",
+              "emoji": "🛡️"
+            },
+            {
+              "headline": "Over in half an hour",
+              "body": "The British fell back after about half an hour. General Pakenham was hit by an American volley while rallying his men and died of his wounds.",
+              "emoji": "⏱️"
+            },
+            {
+              "headline": "A lopsided count",
+              "body": "British casualties topped 2,000 killed, wounded or captured. American losses were under 100. The U.S. ratified the peace treaty on February 16, 1815.",
+              "emoji": "⚖️"
+            },
+            {
+              "headline": "A hero heads for the White House",
+              "body": "The victory made Andrew Jackson a national hero. It set him on the road to the presidency, which he won in 1828.",
+              "emoji": "🏛️"
+            }
+          ],
+          "takeaway": "The Battle of New Orleans on January 8, 1815, was fought after the War of 1812's peace treaty was signed, and it made Andrew Jackson a national hero.",
+          "quiz": [
+            {
+              "question": "Why was the Battle of New Orleans fought after the war's peace treaty was signed?",
+              "options": [
+                "The British refused to accept it",
+                "News of the treaty hadn't reached Louisiana yet",
+                "The treaty excluded Louisiana"
+              ],
+              "answerIndex": 1,
+              "explanation": "News traveled by ship, so neither army knew the Treaty of Ghent had been signed on December 24, 1814."
+            },
+            {
+              "question": "Which pirate helped Jackson defend New Orleans?",
+              "options": [
+                "Blackbeard",
+                "Jean Lafitte",
+                "William Kidd"
+              ],
+              "answerIndex": 1,
+              "explanation": "Jean Lafitte warned of the attack, and his men helped man the American guns."
+            },
+            {
+              "question": "What happened to the British commander, Edward Pakenham?",
+              "options": [
+                "He was captured",
+                "He was wounded and died",
+                "He escaped by ship"
+              ],
+              "answerIndex": 1,
+              "explanation": "He was hit while rallying his troops and died of his wounds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
