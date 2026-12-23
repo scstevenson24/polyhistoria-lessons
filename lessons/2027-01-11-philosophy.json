@@ -1,0 +1,76 @@
+{
+  "subject": "Philosophy",
+  "paths": [
+    {
+      "id": "philosophy-weekly",
+      "title": "Philosophy: weekly picks",
+      "lessons": [
+        {
+          "id": "philosophy-weekly-2027-01-11-01",
+          "title": "The Ship of Theseus: is it still the same ship?",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A hero's ship, kept for ages",
+              "body": "The ancient Greek writer Plutarch tells how the Athenians preserved the ship of their legendary hero Theseus for centuries, down to the time of Demetrius of Phalerum.",
+              "emoji": "⛵"
+            },
+            {
+              "headline": "One plank at a time",
+              "body": "As planks rotted, they took the old ones out and put in new, strong timber. Over enough years, every piece could be replaced.",
+              "emoji": "🪵"
+            },
+            {
+              "headline": "Philosophers take sides",
+              "body": "Plutarch says the ship became a standard example in arguments about things that grow. One side said it was still the same ship; the other said it wasn't.",
+              "emoji": "🏛️"
+            },
+            {
+              "headline": "Hobbes adds a twist",
+              "body": "In the 1600s, Thomas Hobbes asked: what if someone kept every old plank and rebuilt a second ship from them? Which one is really Theseus's ship?",
+              "emoji": "🔁"
+            },
+            {
+              "headline": "Grandfather's axe",
+              "body": "A homespun version: an old axe has had its head replaced, then its handle. No original part is left. Is it the same axe?",
+              "emoji": "🪓"
+            },
+            {
+              "headline": "What makes a thing the same?",
+              "body": "The puzzle asks what keeps something the same over time: its parts, its shape, its history, or simply the name we give it. Philosophers still disagree.",
+              "emoji": "🤔"
+            },
+            {
+              "headline": "Try it on your team",
+              "body": "Players, coaches and even stadiums change, yet fans call it the same team for a century. The Ship of Theseus asks whether they're right, and why.",
+              "emoji": "🏟️"
+            }
+          ],
+          "takeaway": "The Ship of Theseus asks whether something stays the same when all of its parts are replaced, a puzzle that goes back to Plutarch and still has no agreed answer.",
+          "quiz": [
+            {
+              "question": "What did the Athenians do to preserve Theseus's ship?",
+              "options": [
+                "Kept it in a dry museum",
+                "Replaced rotting planks with new timber",
+                "Coated it in bronze"
+              ],
+              "answerIndex": 1,
+              "explanation": "Replacing the planks one by one is what raises the puzzle."
+            },
+            {
+              "question": "What twist did Thomas Hobbes add?",
+              "options": [
+                "The ship sinks and is raised",
+                "The old planks are rebuilt into a second ship",
+                "Theseus returns to claim it"
+              ],
+              "answerIndex": 1,
+              "explanation": "Now there are two candidates for the original ship."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

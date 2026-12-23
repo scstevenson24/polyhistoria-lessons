@@ -1,0 +1,91 @@
+{
+  "subject": "Psychology",
+  "paths": [
+    {
+      "id": "psychology-weekly",
+      "title": "Psychology: weekly picks",
+      "lessons": [
+        {
+          "id": "psychology-weekly-2027-01-11-01",
+          "title": "The forgetting curve, and how to beat it",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A scientist who tested himself",
+              "body": "In the 1880s, German psychologist Hermann Ebbinghaus ran memory experiments with just one subject: himself. He published the results in 1885.",
+              "emoji": "🧑‍🔬"
+            },
+            {
+              "headline": "Words with no meaning",
+              "body": "To keep old knowledge from helping, he used nonsense syllables: consonant-vowel-consonant combinations that meant nothing. He ended up with about 2,300 of them.",
+              "emoji": "🔤"
+            },
+            {
+              "headline": "Lists of 13",
+              "body": "He studied lists of 13 syllables until he could recite one perfectly, then measured how much time he saved when relearning it later.",
+              "emoji": "📝"
+            },
+            {
+              "headline": "Forgetting is fastest at first",
+              "body": "By that measure, about 40% was gone after 20 minutes, over half after an hour, and about two-thirds after a day.",
+              "emoji": "📉"
+            },
+            {
+              "headline": "Then the curve flattens",
+              "body": "After about a day, the drop levels off. Forgetting is steepest right after learning and slows down after that.",
+              "emoji": "〰️"
+            },
+            {
+              "headline": "It still holds up",
+              "body": "In 2015, researchers Jaap Murre and Joeri Dros repeated his experiment and got similar results, 130 years after the original.",
+              "emoji": "🔁"
+            },
+            {
+              "headline": "Space it out",
+              "body": "Ebbinghaus was also first to compare spread-out practice with cramming. The \"spacing effect\" says reviewing at intervals makes memories last longer.",
+              "emoji": "🗓️"
+            },
+            {
+              "headline": "Why this app brings questions back",
+              "body": "That's the idea behind Polyhistoria's review: quiz questions you miss come back a few days later, after memory has had time to fade a bit.",
+              "emoji": "🔔"
+            }
+          ],
+          "takeaway": "Ebbinghaus showed that we forget fastest right after learning, and that spacing out review beats cramming.",
+          "quiz": [
+            {
+              "question": "Who was the only subject in Ebbinghaus's memory experiments?",
+              "options": [
+                "His students",
+                "His family",
+                "Himself"
+              ],
+              "answerIndex": 2,
+              "explanation": "He tested himself, using nonsense syllables."
+            },
+            {
+              "question": "When is forgetting fastest, according to the forgetting curve?",
+              "options": [
+                "Right after learning",
+                "About a week later",
+                "It's steady over time"
+              ],
+              "answerIndex": 0,
+              "explanation": "Most loss happens in the first hour; the curve flattens after about a day."
+            },
+            {
+              "question": "What is the spacing effect?",
+              "options": [
+                "Memories fade with distance",
+                "Spread-out practice beats cramming",
+                "Short lists are easier than long ones"
+              ],
+              "answerIndex": 1,
+              "explanation": "Reviewing at intervals helps memories last longer than one long session."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

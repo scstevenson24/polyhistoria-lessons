@@ -1,0 +1,171 @@
+{
+  "subject": "History",
+  "paths": [
+    {
+      "id": "history-this-week",
+      "title": "This week in history",
+      "lessons": [
+        {
+          "id": "history-weekly-2027-01-11-01",
+          "title": "Cowpens: the battle won by planned retreat",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A pasture for cattle",
+              "body": "The Cowpens was a South Carolina backcountry pasture where cattle grazed on the open range. The grazing kept the field clear of brush.",
+              "emoji": "🐄"
+            },
+            {
+              "headline": "Chased by a feared commander",
+              "body": "In January 1781, British Lieutenant Colonel Banastre Tarleton, just 26, was chasing American General Daniel Morgan. Tarleton was feared and hated; \"Tarleton's Quarter\" meant showing no mercy.",
+              "emoji": "🏇"
+            },
+            {
+              "headline": "A river at their backs",
+              "body": "Morgan chose to fight with the flooded Broad River about six miles behind him. With no easy way out, his men would have to hold their ground.",
+              "emoji": "🌊"
+            },
+            {
+              "headline": "Just two shots, boys",
+              "body": "Morgan set three lines. Sharpshooters hid in front. Behind them, Andrew Pickens's militia were asked to fire just two volleys. Continental soldiers waited in a third line.",
+              "emoji": "🎯"
+            },
+            {
+              "headline": "A retreat that wasn't",
+              "body": "On January 17, 1781, the militia fired and pulled back as planned. The British charged ahead, thinking the Americans were breaking.",
+              "emoji": "↩️"
+            },
+            {
+              "headline": "The trap closes",
+              "body": "Morgan's Continentals held, William Washington's cavalry hit one British flank, and the re-formed militia hit the other. \"Old Morgan was never beaten!\" Morgan shouted as he rallied them.",
+              "emoji": "🪤"
+            },
+            {
+              "headline": "Under an hour",
+              "body": "The battle took less than an hour. Tarleton escaped, but the British lost more than 800 men killed, wounded or captured. Morgan lost fewer than 150.",
+              "emoji": "⏱️"
+            },
+            {
+              "headline": "Turning point in the South",
+              "body": "The National Park Service calls Cowpens the turning point of the war in the South. Cornwallis chased the Americans north, and that October he surrendered at Yorktown.",
+              "emoji": "🏁"
+            }
+          ],
+          "takeaway": "At Cowpens on January 17, 1781, Daniel Morgan used a planned militia retreat to lure the British into a trap, turning the war in the South.",
+          "quiz": [
+            {
+              "question": "What did Morgan ask his militia to do?",
+              "options": [
+                "Hold the line to the last man",
+                "Fire two volleys, then fall back",
+                "Charge the British cavalry"
+              ],
+              "answerIndex": 1,
+              "explanation": "Their planned retreat pulled the British forward into the trap."
+            },
+            {
+              "question": "Why did Morgan like having the Broad River behind him?",
+              "options": [
+                "Boats could bring supplies",
+                "His men couldn't easily run away",
+                "It hid his cavalry"
+              ],
+              "answerIndex": 1,
+              "explanation": "With the flooded river at their backs, his men had to stand and fight."
+            },
+            {
+              "question": "Where did the name Cowpens come from?",
+              "options": [
+                "A cattle pasture",
+                "A British fort",
+                "A nearby town founder"
+              ],
+              "answerIndex": 0,
+              "explanation": "It was a local name for open-range cattle pasture."
+            }
+          ]
+        },
+        {
+          "id": "history-weekly-2027-01-11-02",
+          "title": "The deadly molasses flood of Boston",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A warm winter day",
+              "body": "Around 1 p.m. on January 15, 1919, it was unusually warm in Boston's North End. Then a giant storage tank near the waterfront burst.",
+              "emoji": "🌤️"
+            },
+            {
+              "headline": "2.3 million gallons",
+              "body": "The 50-foot-tall tank, owned by the Purity Distilling Company, held about 2.3 million gallons of molasses headed for distilleries.",
+              "emoji": "🛢️"
+            },
+            {
+              "headline": "A wave at 35 mph",
+              "body": "Molasses poured out in a sticky wave moving about 35 miles per hour, far faster than anyone could run.",
+              "emoji": "🌊"
+            },
+            {
+              "headline": "Crushing everything",
+              "body": "The wave knocked an elevated train off its tracks, crushed buildings, and pushed a firehouse off its foundation.",
+              "emoji": "🚋"
+            },
+            {
+              "headline": "21 lives lost",
+              "body": "Twenty-one people died and about 150 were hurt. The dead included two 10-year-old children and firefighter George Layhe.",
+              "emoji": "🕯️"
+            },
+            {
+              "headline": "The leak they painted over",
+              "body": "Neighbors knew the tank leaked, and kids even collected the drips. The company painted the tank brown to hide the seepage.",
+              "emoji": "🎨"
+            },
+            {
+              "headline": "Salt water to the rescue",
+              "body": "Cleanup crews found that salt water broke down the molasses, so they hosed the streets with water pumped from the harbor.",
+              "emoji": "🚒"
+            },
+            {
+              "headline": "Blame and new rules",
+              "body": "The owners blamed anarchist bombers. In 1925, a court-appointed auditor ruled the company's negligence caused the collapse. The disaster led to rules requiring engineers to sign off on plans.",
+              "emoji": "📐"
+            }
+          ],
+          "takeaway": "On January 15, 1919, a leaky tank released 2.3 million gallons of molasses in a 35 mph wave that killed 21 people in Boston.",
+          "quiz": [
+            {
+              "question": "About how fast did the molasses wave move?",
+              "options": [
+                "5 mph",
+                "35 mph",
+                "100 mph"
+              ],
+              "answerIndex": 1,
+              "explanation": "The wave moved about 35 miles per hour, faster than people could run."
+            },
+            {
+              "question": "What helped crews clean up the molasses?",
+              "options": [
+                "Sand from the beach",
+                "Salt water from the harbor",
+                "Steam from fire engines"
+              ],
+              "answerIndex": 1,
+              "explanation": "Salt water broke down the molasses, so crews pumped it from the harbor."
+            },
+            {
+              "question": "Who was ultimately found responsible?",
+              "options": [
+                "Anarchist bombers",
+                "The tank's owners, for negligence",
+                "The elevated railway"
+              ],
+              "answerIndex": 1,
+              "explanation": "In 1925 an auditor ruled the owners' negligence caused the collapse."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

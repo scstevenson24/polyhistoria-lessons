@@ -1,0 +1,86 @@
+{
+  "subject": "Sports",
+  "paths": [
+    {
+      "id": "sports-this-week",
+      "title": "This week in sports",
+      "lessons": [
+        {
+          "id": "sports-weekly-2027-01-11-01",
+          "title": "The flower vase that picked the NFC divisions",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Two leagues become one",
+              "body": "On June 8, 1966, the NFL and the rival AFL announced they would merge. The full merger took effect in 1970: one league with two conferences.",
+              "emoji": "🤝"
+            },
+            {
+              "headline": "Somebody had to switch",
+              "body": "The AFL had 10 teams and the NFL had 16. In May 1969, three NFL clubs agreed to move over for a cash payment: the Baltimore Colts, Cleveland Browns and Pittsburgh Steelers.",
+              "emoji": "🔀"
+            },
+            {
+              "headline": "Thirteen and thirteen",
+              "body": "That made two 13-team conferences, the AFC and the NFC. But the 13 NFC teams couldn't agree on how to split into divisions.",
+              "emoji": "⚖️"
+            },
+            {
+              "headline": "Months of arguing",
+              "body": "The NFC debate dragged on for about eight months. A January 1970 meeting ran late into the night and still ended without a deal.",
+              "emoji": "🗯️"
+            },
+            {
+              "headline": "Five plans, one vase",
+              "body": "Commissioner Pete Rozelle wrote up five possible lineups and put a slip for each into a glass flower vase.",
+              "emoji": "🏺"
+            },
+            {
+              "headline": "The secretary's draw",
+              "body": "Rozelle's longtime secretary, Thelma Elkjer, reached in and drew Plan 3. That slip of paper set the NFC divisions.",
+              "emoji": "🎟️"
+            },
+            {
+              "headline": "Rivalries born by chance",
+              "body": "Plan 3 put Dallas in the NFC East with the Giants, Eagles and Washington. Its East and Central divisions live on as today's NFC East and NFC North.",
+              "emoji": "🎲"
+            }
+          ],
+          "takeaway": "When the NFL and AFL merged, three NFL teams moved to the AFC, and the NFC's divisions were finally picked by drawing a plan out of a flower vase in January 1970.",
+          "quiz": [
+            {
+              "question": "Which three NFL teams moved to the AFC in the merger?",
+              "options": [
+                "Colts, Browns and Steelers",
+                "Packers, Bears and Lions",
+                "Cowboys, Giants and Eagles"
+              ],
+              "answerIndex": 0,
+              "explanation": "The Colts, Browns and Steelers joined the 10 AFL teams to make a 13-team AFC."
+            },
+            {
+              "question": "How were the NFC's divisions finally chosen?",
+              "options": [
+                "A vote of the owners",
+                "A plan drawn from a flower vase",
+                "A coin flip by the commissioner"
+              ],
+              "answerIndex": 1,
+              "explanation": "After months of deadlock, five plans went into a vase and one was drawn."
+            },
+            {
+              "question": "Who drew the winning plan?",
+              "options": [
+                "Pete Rozelle",
+                "Thelma Elkjer, Rozelle's secretary",
+                "Lamar Hunt"
+              ],
+              "answerIndex": 1,
+              "explanation": "Rozelle's longtime secretary drew Plan 3."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
