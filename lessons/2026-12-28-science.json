@@ -1,0 +1,86 @@
+{
+  "subject": "Science",
+  "paths": [
+    {
+      "id": "science-weekly",
+      "title": "Science: weekly picks",
+      "lessons": [
+        {
+          "id": "science-weekly-2026-12-28-01",
+          "title": "Why Earth is closest to the sun in January",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Closest in the dead of winter",
+              "body": "On January 3, 2027, Earth hits perihelion, its closest point to the sun all year. For the Northern Hemisphere, that's in the middle of winter.",
+              "emoji": "☀️"
+            },
+            {
+              "headline": "About 91.4 million miles",
+              "body": "At perihelion, Earth is about 91.4 million miles from the sun. That's roughly 3% closer than in early July, when we're farthest away.",
+              "emoji": "📏"
+            },
+            {
+              "headline": "A slightly squashed circle",
+              "body": "Earth's orbit isn't a perfect circle. It's a very slightly oval path, so our distance from the sun changes a little through the year.",
+              "emoji": "🥚"
+            },
+            {
+              "headline": "Seasons come from the tilt",
+              "body": "Distance doesn't make the seasons. Earth's axis is tilted, so the hemisphere leaning toward the sun gets more direct sunlight and has summer.",
+              "emoji": "🌍"
+            },
+            {
+              "headline": "Summer down under",
+              "body": "That's why Australia and Argentina have summer in early January. Their half of Earth is tilted toward the sun just as we pass closest to it.",
+              "emoji": "🏖️"
+            },
+            {
+              "headline": "Fastest when closest",
+              "body": "Earth moves fastest near perihelion, about 19 miles per second. Speeding through this stretch makes northern winter almost five days shorter than northern summer.",
+              "emoji": "🚀"
+            },
+            {
+              "headline": "You can't tell by looking",
+              "body": "The sun does look a few percent bigger in January than in July, but the difference is far too small to notice with your eyes.",
+              "emoji": "👀"
+            }
+          ],
+          "takeaway": "Earth is closest to the sun in early January, but seasons come from the tilt of Earth's axis, not distance.",
+          "quiz": [
+            {
+              "question": "When is Earth closest to the sun?",
+              "options": [
+                "Early July",
+                "Early January",
+                "The March equinox"
+              ],
+              "answerIndex": 1,
+              "explanation": "Perihelion falls in early January; in 2027 it's January 3."
+            },
+            {
+              "question": "What causes the seasons?",
+              "options": [
+                "Earth's distance from the sun",
+                "The tilt of Earth's axis",
+                "Changes in the sun's brightness"
+              ],
+              "answerIndex": 1,
+              "explanation": "The tilt decides which hemisphere gets more direct sunlight."
+            },
+            {
+              "question": "Why is northern winter a bit shorter than northern summer?",
+              "options": [
+                "Earth moves faster when it's closer to the sun",
+                "The sun gives off less heat in winter",
+                "Leap years shorten winter"
+              ],
+              "answerIndex": 0,
+              "explanation": "Earth speeds up near perihelion, so it gets through winter almost five days faster."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

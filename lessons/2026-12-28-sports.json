@@ -1,0 +1,86 @@
+{
+  "subject": "Sports",
+  "paths": [
+    {
+      "id": "sports-this-week",
+      "title": "This week in sports",
+      "lessons": [
+        {
+          "id": "sports-weekly-2026-12-28-01",
+          "title": "How the 12-team playoff bracket works",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "The champs are already out",
+              "body": "Indiana won last season's national title as the No. 1 seed. This year, as the No. 9 seed, the Hoosiers lost 31-21 to No. 8 BYU in the first round on December 18.",
+              "emoji": "😱"
+            },
+            {
+              "headline": "From two teams to twelve",
+              "body": "From 1998 to 2013, the BCS picked just two teams for a title game. A four-team playoff followed, and since the 2024 season, 12 teams get in.",
+              "emoji": "📈"
+            },
+            {
+              "headline": "The top four rest",
+              "body": "The four top seeds skip the first round. This year that's Georgia, Utah, Notre Dame and Wake Forest, who wait for the winners in the quarterfinals.",
+              "emoji": "🛌"
+            },
+            {
+              "headline": "A rule that changed fast",
+              "body": "In 2024, byes went to the four best-ranked conference champions. Boise State was ranked ninth but got the No. 3 seed. Since 2025, seeds simply follow the committee's rankings.",
+              "emoji": "🔄"
+            },
+            {
+              "headline": "Playoff games on campus",
+              "body": "First-round games are played at the higher seed's home stadium. Before 2024, no College Football Playoff game had ever been played on a campus.",
+              "emoji": "🏟️"
+            },
+            {
+              "headline": "Then the bowls take over",
+              "body": "The quarterfinals are bowl games: the Fiesta Bowl on December 30, then the Cotton, Peach and Rose Bowls on New Year's Day. The title game is January 25 in Las Vegas.",
+              "emoji": "🌹"
+            },
+            {
+              "headline": "Low seeds can win it all",
+              "body": "Ohio State won the first 12-team title as the No. 8 seed. This year, No. 11 Iowa already beat No. 6 Tennessee 25-24 to reach the Cotton Bowl.",
+              "emoji": "🎯"
+            }
+          ],
+          "takeaway": "The 12-team playoff gives the top four seeds a bye, plays round one on campus, and moves to the big bowls on New Year's, where any seed can get hot.",
+          "quiz": [
+            {
+              "question": "Who gets a first-round bye in the current College Football Playoff?",
+              "options": [
+                "The four conference champions with the best records",
+                "The top four seeds in the committee's rankings",
+                "Every team ranked in the top eight"
+              ],
+              "answerIndex": 1,
+              "explanation": "Since 2025, byes go to the top four seeds, which follow the committee's rankings."
+            },
+            {
+              "question": "Where are first-round playoff games played?",
+              "options": [
+                "At the higher seed's home stadium",
+                "At neutral bowl sites",
+                "In Las Vegas"
+              ],
+              "answerIndex": 0,
+              "explanation": "Round one is on campus at the higher seed's stadium; bowls host the quarterfinals."
+            },
+            {
+              "question": "What seed was Ohio State when it won the first 12-team title?",
+              "options": [
+                "No. 1",
+                "No. 4",
+                "No. 8"
+              ],
+              "answerIndex": 2,
+              "explanation": "The Buckeyes won it all as the No. 8 seed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

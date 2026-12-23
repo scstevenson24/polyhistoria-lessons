@@ -1,0 +1,91 @@
+{
+  "subject": "Technology and inventions",
+  "paths": [
+    {
+      "id": "technology-weekly",
+      "title": "Technology and inventions: weekly picks",
+      "lessons": [
+        {
+          "id": "technology-weekly-2026-12-28-01",
+          "title": "The ball drop began as a clock for sailors",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "A New Year's ritual with a past",
+              "body": "Every December 31, a glowing ball slides down a pole in Times Square. The idea comes from an old invention built to help ships find their way.",
+              "emoji": "🎆"
+            },
+            {
+              "headline": "Lost without the right time",
+              "body": "To work out longitude at sea, navigators needed to know the exact time back home. Ships carried precise clocks called marine chronometers, which had to be set correctly before sailing.",
+              "emoji": "🧭"
+            },
+            {
+              "headline": "A captain's bright idea",
+              "body": "In 1829, Royal Navy captain Robert Wauchope set up the first modern time ball at Portsmouth, England. Sailors watched it drop and set their chronometers by it.",
+              "emoji": "⚓"
+            },
+            {
+              "headline": "Greenwich, every day at 1 p.m.",
+              "body": "In 1833, the Royal Observatory at Greenwich added a time ball for ships on the Thames. It has dropped at 1 p.m. every day since.",
+              "emoji": "🔭"
+            },
+            {
+              "headline": "Telegraph and radio",
+              "body": "After about 1850, telegraph signals let balls drop far from any observatory. America's first went up in Washington in 1845. Radio time signals, starting in 1924, made most balls obsolete.",
+              "emoji": "⚡"
+            },
+            {
+              "headline": "A newspaper's publicity stunt",
+              "body": "In 1907, New York Times publisher Adolph Ochs dropped an iron and wood ball from his new building to mark the new year. It weighed 700 pounds and carried 100 light bulbs.",
+              "emoji": "🗞️"
+            },
+            {
+              "headline": "Two years in the dark",
+              "body": "The drop was skipped for New Year's 1942 and 1943 because of wartime dimouts. Crowds held a moment of silence and heard recorded bells instead.",
+              "emoji": "🌑"
+            },
+            {
+              "headline": "Bigger than ever",
+              "body": "The newest ball, the Constellation Ball, debuted for 2026. It is 12.5 feet wide, weighs 12,350 pounds, and is covered with 5,280 Waterford crystal circles.",
+              "emoji": "💎"
+            }
+          ],
+          "takeaway": "The Times Square ball drop copies the time ball, a 19th-century invention that let sailors set their clocks to find longitude at sea.",
+          "quiz": [
+            {
+              "question": "What were time balls originally for?",
+              "options": [
+                "Celebrating the new year",
+                "Helping ships set their chronometers",
+                "Warning of storms"
+              ],
+              "answerIndex": 1,
+              "explanation": "Sailors set their marine chronometers by the drop, which helped them find longitude."
+            },
+            {
+              "question": "When does the Greenwich time ball drop each day?",
+              "options": [
+                "Noon",
+                "1 p.m.",
+                "Midnight"
+              ],
+              "answerIndex": 1,
+              "explanation": "It has dropped at 1 p.m. every day since 1833."
+            },
+            {
+              "question": "Why was the Times Square drop skipped in 1942 and 1943?",
+              "options": [
+                "A fireworks ban",
+                "Wartime dimouts",
+                "The ball was being rebuilt"
+              ],
+              "answerIndex": 1,
+              "explanation": "Wartime dimouts limited lights, so crowds heard recorded bells instead."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

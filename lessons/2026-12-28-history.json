@@ -1,0 +1,166 @@
+{
+  "subject": "History",
+  "paths": [
+    {
+      "id": "history-this-week",
+      "title": "This week in history",
+      "lessons": [
+        {
+          "id": "history-weekly-2026-12-28-01",
+          "title": "Washington's campfire trick at Princeton",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "An army about to vanish",
+              "body": "In late December 1776, many of Washington's soldiers had enlistments ending December 31. About 3,300 agreed to stay a little longer, but only for extra pay.",
+              "emoji": "🥶"
+            },
+            {
+              "headline": "Trapped by a creek",
+              "body": "On January 2, 1777, General Cornwallis and about 8,000 British veterans pinned Washington's army against Assunpink Creek near Trenton. He planned to finish the job the next morning.",
+              "emoji": "🪤"
+            },
+            {
+              "headline": "Fires left burning",
+              "body": "That night the Americans slipped away, leaving campfires burning so the British thought they were still there. A sudden freeze hardened the muddy roads enough to march on.",
+              "emoji": "🔥"
+            },
+            {
+              "headline": "A tip about a back road",
+              "body": "A young informant, probably a Princeton student, had reported that a back road into Princeton was unguarded. Washington's army took that road through the dark.",
+              "emoji": "🗺️"
+            },
+            {
+              "headline": "General Mercer falls",
+              "body": "At dawn on January 3, Americans ran into British troops. General Hugh Mercer's horse was shot, and British soldiers beat and bayoneted him. He died nine days later.",
+              "emoji": "⚔️"
+            },
+            {
+              "headline": "Thirty yards from the enemy",
+              "body": "Washington rode up on a white horse, calling \"Parade with us my brave fellows!\" At one point he was only 30 yards from the British line. An aide covered his eyes, expecting the worst.",
+              "emoji": "🐎"
+            },
+            {
+              "headline": "A win over the regulars",
+              "body": "Washington came through untouched, and the British broke. The American Battlefield Trust calls it his first victory over British regulars in the field, a huge boost after a year of defeats.",
+              "emoji": "🏆"
+            }
+          ],
+          "takeaway": "Washington escaped a trap at Trenton with fake campfires and a night march, then beat British regulars at Princeton on January 3, 1777.",
+          "quiz": [
+            {
+              "question": "How did Washington fool Cornwallis the night before Princeton?",
+              "options": [
+                "He sent a fake surrender letter",
+                "He left campfires burning and marched away",
+                "He disguised troops as Hessians"
+              ],
+              "answerIndex": 1,
+              "explanation": "The burning campfires made the British think the Americans were still at Assunpink Creek."
+            },
+            {
+              "question": "What happened to General Hugh Mercer at Princeton?",
+              "options": [
+                "He captured Nassau Hall",
+                "He was badly wounded and later died",
+                "He led the British retreat"
+              ],
+              "answerIndex": 1,
+              "explanation": "His horse was shot, and British soldiers beat and bayoneted him. He died nine days later."
+            },
+            {
+              "question": "How close to the British line did Washington get?",
+              "options": [
+                "About 30 yards",
+                "About half a mile",
+                "He stayed at the rear"
+              ],
+              "answerIndex": 0,
+              "explanation": "He rode within about 30 yards of the enemy, in easy musket range, and wasn't hit."
+            }
+          ]
+        },
+        {
+          "id": "history-weekly-2026-12-28-02",
+          "title": "The night FDR called America an arsenal",
+          "estimatedMinutes": 3,
+          "cards": [
+            {
+              "headline": "Not a war speech, he said",
+              "body": "On December 29, 1940, Franklin Roosevelt gave a fireside chat from the White House. He opened by saying, \"This is not a fireside chat on war.\"",
+              "emoji": "📻"
+            },
+            {
+              "headline": "Britain stood almost alone",
+              "body": "America was still neutral. Roosevelt warned that if Britain fell, the Axis would control Europe, Asia, Africa, Australasia and the high seas.",
+              "emoji": "🇬🇧"
+            },
+            {
+              "headline": "Help now to stay out later",
+              "body": "His argument: there was \"far less chance of the United States getting into war, if we do all we can now\" to support the nations fighting the Axis.",
+              "emoji": "🤔"
+            },
+            {
+              "headline": "Weapons, not soldiers",
+              "body": "He promised there was \"no demand for sending an American Expeditionary Force outside our own borders.\" America would send the tools of war, not troops.",
+              "emoji": "🪖"
+            },
+            {
+              "headline": "The famous line",
+              "body": "Then came the phrase that stuck: \"We must be the great arsenal of democracy.\" He asked for the same patriotism and sacrifice Americans would show if they were at war.",
+              "emoji": "🏭"
+            },
+            {
+              "headline": "A borrowed phrase",
+              "body": "Several people claim credit for the phrase. One story says French diplomat Jean Monnet used it, until Justice Felix Frankfurter asked him to stop so Roosevelt could use it.",
+              "emoji": "✍️"
+            },
+            {
+              "headline": "London burned the same night",
+              "body": "German bombers hit London with about 100,000 mostly small firebombs, starting some 1,500 fires. About 160 people died, including 12 firefighters. It became known as the Second Great Fire of London.",
+              "emoji": "🔥"
+            },
+            {
+              "headline": "St Paul's must be saved",
+              "body": "Churchill ordered that St Paul's Cathedral \"must be saved at all costs.\" A photo of its dome rising above the smoke became a symbol of London holding on.",
+              "emoji": "⛪"
+            }
+          ],
+          "takeaway": "On December 29, 1940, FDR asked a neutral America to become \"the great arsenal of democracy,\" the same night London endured one of its worst raids.",
+          "quiz": [
+            {
+              "question": "What did Roosevelt say America must become?",
+              "options": [
+                "The policeman of the world",
+                "The great arsenal of democracy",
+                "A fortress of freedom"
+              ],
+              "answerIndex": 1,
+              "explanation": "The famous line was \"We must be the great arsenal of democracy.\""
+            },
+            {
+              "question": "What did FDR promise about American troops?",
+              "options": [
+                "They would land in France by spring",
+                "No expeditionary force was being sent abroad",
+                "Only volunteers would go"
+              ],
+              "answerIndex": 1,
+              "explanation": "He said there was no demand for an American Expeditionary Force outside US borders."
+            },
+            {
+              "question": "Which London building did Churchill say must be saved that night?",
+              "options": [
+                "Buckingham Palace",
+                "Westminster Abbey",
+                "St Paul's Cathedral"
+              ],
+              "answerIndex": 2,
+              "explanation": "Churchill ordered that St Paul's be saved at all costs, and its dome survived."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
